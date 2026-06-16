@@ -1,3 +1,7 @@
 .venv/
 __pycache__/
 *.pyc
+klucze_rsa.json
+*_rsa_*.bmp
+*_odszyfrowany.bmp
+*.json
